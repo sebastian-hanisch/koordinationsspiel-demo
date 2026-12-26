@@ -8,7 +8,7 @@ Abgrenzung: Im Überlastungsspiel der `nash-demo` meiden die Lkw dasselbe Tor; d
 
 ## Kernfrage
 
-*Wenn jeder dasselbe wählen will: welche Gleichgewichte gibt es, in welches läuft man, und ist das auszahlungsdominante auch das gewählte?* Risikodominanz (risk dominance), Hirschjagd (Stag Hunt) und der Einzugsbereich (basin of attraction) 1 − p\* sind Lehrbuchstoff (Harsanyi und Selten 1988, Kandori, Mailath und Rob 1993). Eigenes dieser Demo sind (1) die **Zahlen über Zufallsspiele**, (2) der **exakte Start ohne Absprache** im Bündelungs-Vehikel (Kette über die Zahl der Bündelnden, in Brüchen), (3) der Beleg, dass das Gibbs-Maß die Logit-Kette trifft, (4) der Kampf der Geschlechter mit gemessenen Einzugsbereichen und (5) die Streuung im Granovetter-Modell.
+*Wenn jeder dasselbe wählen will: welche Gleichgewichte gibt es, in welches läuft man, und ist das auszahlungsdominante auch das gewählte?* Risikodominanz (risk dominance), Hirschjagd (Stag Hunt) und der Einzugsbereich (basin of attraction) 1 − p\* sind bekannte Begriffe (Risikodominanz nach Harsanyi und Selten, Gleichgewichtsauswahl nach Kandori, Mailath und Rob; siehe Quellen). Eigenes dieser Demo sind (1) die **Zahlen über Zufallsspiele**, (2) der **exakte Start ohne Absprache** im Bündelungs-Vehikel (Kette über die Zahl der Bündelnden, in Brüchen), (3) der Beleg, dass das Gibbs-Maß die Logit-Kette trifft, (4) der Kampf der Geschlechter mit gemessenen Einzugsbereichen und (5) die Streuung im Granovetter-Modell.
 
 ## Befunde und Korrekturen gegenüber dem Plan
 
@@ -33,7 +33,6 @@ Die Hypothesen des Einzelplans (`koordinationsspiele-planung/STUECK-1-koordinati
 - **Tab 6 hat keinen eigenen V/C-Regler:** Er wertet das gewählte Spiel aus (sonst wäre ein Regler im Koordinationsfall ohne Wirkung); der Schnellstart „Feiglingsspiel“ lädt V = 4, C = 6.
 - **Zwei-Rollen-Gitter statt Zufallspunkte:** 50 × 50 feste Anfangspunkte, die Spaltenrolle um ein Viertel Zelle versetzt, damit im symmetrischen Spiel die Trennlinie p + q = 1 nicht 50-mal getroffen wird. Dadurch 0,49 statt 0,497 (Vormessung, 10 000 Zufallspunkte) im symmetrischen Fall; der Grenzwert ist 0,5.
 - **Anti-Tab:** 1 000 feste Anfangsanteile statt zufälliger Ziehungen (kein Strom nötig).
-- **Quellen** aus dem Plan sind nur dort aufgenommen, wo ein Abstract geprüft wurde (siehe unten).
 
 ## Modell
 
@@ -65,7 +64,13 @@ Alle Zufallszahlen kommen aus SplitMix64 (gleiche Eingabe, gleiche Zahlen auf je
 
 ## Quellen
 
-Am Abstract oder an der bibliographischen Angabe geprüft (nicht im Volltext gelesen): Kandori, Mailath, Rob (1993), „Learning, Mutation, and Long Run Equilibria in Games“, *Econometrica* 61(1), 29–56 (in 2×2-Spielen mit zwei strikten Gleichgewichten wird bei großer Population das risikodominante gewählt). Monderer, Shapley (1996), „Potential Games“, *Games and Economic Behavior* 14, 124–143. Blume (1993), „The Statistical Mechanics of Strategic Interaction“, *Games and Economic Behavior* 5(3), 387–424 (Logit-ähnliche Wahl und Gleichgewichtsauswahl in 2×2-Koordinationsspielen). Granovetter (1978), „Threshold Models of Collective Behavior“, *American Journal of Sociology* 83(6), 1420–1443. Harsanyi, Selten (1988), *A General Theory of Equilibrium Selection in Games* (Risikodominanz und Auszahlungsdominanz; Verlag nicht geprüft). **Nicht geprüft und nicht verwendet:** Young (1993), Schelling (1960).
+**Gelesen:**
+
+- Weidenholzer, S. (2010), „Coordination Games and Local Interactions: A Survey of the Game Theoretic Literature“, *Games* 1, 551–585: Risikodominanz nach Harsanyi und Selten; Proposition 2 nach Kandori, Mailath und Rob (bei bester Antwort mit seltenen Fehlern, vollständiger Durchmischung und genügend großer Population bleibt auf lange Sicht nur der Zustand, in dem alle die risikodominante Strategie spielen).
+- Alós-Ferrer, C. und Netzer, N. (2008), „The Logit-Response Dynamics“, TWI Research Paper Series No. 28 (Arbeitspapier): Proposition 1 (Gibbs-Maß in Potentialspielen, ein Spieler je Schritt) und Korollar 1 (bei verschwindendem Rauschen bleiben die Zustände mit dem größten Potential).
+- Wiedermann, M., Smith, E. K., Heitzig, J. und Donges, J. F. (2020), „A network-based microfoundation of Granovetter’s threshold model for social tipping“, arXiv 1911.04126: das Schwellenmodell nach Granovetter.
+
+**Nach diesen Arbeiten zitiert, nicht selbst gelesen:** Kandori, Mailath, Rob (1993), *Econometrica* 61(1), 29–56; Monderer, Shapley (1996), *Games and Economic Behavior* 14, 124–143; Blume (1993), *Games and Economic Behavior* 5(3), 387–424; Granovetter (1978), *American Journal of Sociology* 83(6), 1420–1443; Harsanyi, Selten (1988), *A General Theory of Equilibrium Selection in Games*, MIT Press.
 
 ## Verifikation
 

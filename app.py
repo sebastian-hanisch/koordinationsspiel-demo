@@ -447,7 +447,10 @@ $$\pi(k) \propto \binom{n}{k}\, e^{\beta\,\Phi(k)}$$
 
 $$F(x) = \Phi_N\!\left(\frac{x-\mu}{\sigma}\right), \qquad x_{t+1} = \max\bigl(s_0,\ F(x_t)\bigr)$$
 
-**Literatur.** Die Quellen sind in der README mit Fundstelle genannt (am Abstract geprüft, nicht im Volltext gelesen).
+**Literatur.** Gelesen: S. Weidenholzer, *Coordination Games and Local Interactions*, Games 1, 2010, 551–585 (Risikodominanz nach Harsanyi und Selten,
+Auswahl bei seltenen Fehlern nach Kandori, Mailath und Rob); C. Alós-Ferrer und N. Netzer, *The Logit-Response Dynamics*, TWI Research Paper Series 28, 2008
+(Gibbs-Maß der Logit-Kette in Potentialspielen); M. Wiedermann u. a., arXiv 1911.04126, 2020 (Schwellenmodell nach Granovetter). Die README nennt, was nach diesen
+Arbeiten zitiert ist.
         """
     )
 
