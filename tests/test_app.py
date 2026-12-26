@@ -131,3 +131,11 @@ def test_all_sliders_at_their_minima_and_all_at_their_maxima_do_not_raise():
             at.selectbox(key="rule_select").set_value(rule)
             at.run(timeout=TIMEOUT)
             assert not at.exception, (edge, rule, [str(e) for e in at.exception])
+
+
+def test_lesehilfe_steht_nur_einmal():
+    """Die Lesehilfe (Einleitungssatz und Symboltabelle) kommt aus dem erzeugten Block; im Formelteil steht sie nicht noch einmal."""
+    at = _fresh_app()
+    formeln = next(e for e in at.expander if e.label == "📐 Mathematische Formulierung")
+    assert sum(m.value.count("**Lesehilfe.**") for m in at.markdown) == 1
+    assert sum(m.value.count("| Symbol | Bedeutung |") for m in formeln.markdown) == 1

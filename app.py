@@ -411,18 +411,6 @@ with st.expander("📐 Mathematische Formulierung"):
     # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
-**Lesehilfe.** Gegeben ist ein symmetrisches 2×2-Spiel mit den Auszahlungen $a, b, c, d$; gesucht sind seine Gleichgewichte, ihre Einzugsbereiche und die Verteilung, die Logit-Lernen annimmt.
-
-| Symbol | Bedeutung |
-|---|---|
-| $a, b$ | Auszahlung, wenn beide bündeln bzw. beide direkt fahren |
-| $c, d$ | Auszahlung, wenn ich bündele und der andere direkt fährt bzw. umgekehrt |
-| $x$ | Anteil der Bündelnden |
-| $p^*$ | Anteil, bei dem Bündeln und Direktfahren gleich viel zahlen |
-| $n,\ k$ | Zahl der Betriebe, Zahl der Bündelnden |
-| $\beta$ | Schärfe des Logit-Lernens |
-| $\Phi$ | Potential |
-
 **Auszahlung gegen einen Anteil $x$ der Bündelnden unter den anderen.**
 
 $$u_S(x) = x\,a + (1-x)\,c, \qquad u_H(x) = x\,d + (1-x)\,b$$
